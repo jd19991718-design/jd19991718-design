@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center">Abrahan. T</h1>
+<p align="center"><strong>Cybersecurity Learner · Hands-on Labs · Security Operations</strong></p>
+<p align="center">
+  <a href="https://cyberlog-portafolio.meshedreed66.chatgpt.site">CyberLog — Portafolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://tryhackme.com/p/nelsontorres222006">TryHackMe</a>
+</p>
 
-<!--
-**jd19991718-design/jd19991718-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Acerca de mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estoy construyendo una base sólida en ciberseguridad mediante formación práctica, documentación técnica y proyectos reproducibles. Mi objetivo es entender cómo funcionan los sistemas, reconocer riesgos y aprender a protegerlos.
+
+> **Learn. Practice. Document. Improve.**
+
+### Áreas de estudio · Learning roadmap
+
+| Área | Enfoque de aprendizaje |
+| --- | --- |
+| Networking | TCP/IP, DNS, HTTP, puertos y análisis de tráfico |
+| Sistemas operativos | Fundamentos de Linux y Windows |
+| Defensive security | Análisis de registros, detección y respuesta a incidentes |
+| Offensive security | Metodologías de evaluación en laboratorios autorizados |
+| Python | Automatización de tareas y análisis de datos de seguridad |
+
+### Bitácora y proyectos
+
+- **CyberLog:** mi portafolio de aprendizaje, laboratorios y evidencias.
+- **TryHackMe:** plataforma donde practico y desarrollo habilidades.
+- **[Cybersecurity Labs](https://github.com/jd19991718-design/cybersecurity-labs):** repositorio de ejercicios, proyectos y documentación técnica.
+- **[Auth Log Review](https://github.com/jd19991718-design/cybersecurity-labs/tree/main/projects/auth-log-review):** proyecto inicial guiado para aprender análisis defensivo de registros de autenticación.
+
+Mis avances se documentarán con contexto, metodología, resultados y lecciones aprendidas. No publicaré soluciones restringidas, credenciales, datos privados ni pruebas sobre sistemas sin autorización.
+
+---
+
+<p align="center"><em>Building skills through consistency, curiosity and hands-on practice.</em></p>
