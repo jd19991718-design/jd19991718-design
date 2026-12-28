@@ -1,9 +1,11 @@
 <h1 align="center">Abrahan. T</h1>
 <p align="center"><strong>Cybersecurity Learner · Hands-on Labs · Security Operations</strong></p>
 <p align="center">
-  <a href="https://cyberlog-portafolio.meshedreed66.chatgpt.site">CyberLog — Portafolio</a>
+  <a href="https://cyberlog-portafolio.meshedreed66.chatgpt.site">Ver portafolio web · CyberLog</a>
   &nbsp;·&nbsp;
   <a href="https://tryhackme.com/p/nelsontorres222006">TryHackMe</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/jd19991718-design/cybersecurity-labs">Laboratorios</a>
 </p>
 
 ---
@@ -26,7 +28,7 @@ Estoy construyendo una base sólida en ciberseguridad mediante formación práct
 
 ### Bitácora y proyectos
 
-- **CyberLog:** mi portafolio de aprendizaje, laboratorios y evidencias.
+- **[Ver portafolio web (CyberLog)](https://cyberlog-portafolio.meshedreed66.chatgpt.site):** aprendizaje, laboratorios y evidencias.
 - **TryHackMe:** plataforma donde practico y desarrollo habilidades.
 - **[Cybersecurity Labs](https://github.com/jd19991718-design/cybersecurity-labs):** repositorio de ejercicios, proyectos y documentación técnica.
 - **[Auth Log Review](https://github.com/jd19991718-design/cybersecurity-labs/tree/main/projects/auth-log-review):** proyecto inicial guiado para aprender análisis defensivo de registros de autenticación.
